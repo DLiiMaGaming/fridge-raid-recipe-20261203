@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // Fridge-Raid Sunrise Skillet: a 10-minute, high-protein breakfast a student
 // can cook from a basic fridge — eggs, oats, yogurt, bread, frozen veg —
 // in one ordinary pan. The program writes the full recipe to /output/entry.txt.
-const entry = `FRIDGE-RAID SUNRISE SKILLET — 10 minutes, 1 pan, ~27 g protein
+const entry = `FRIDGE-RAID SUNRISE SKILLET — 10 minutes, 1 pan, ~30 g protein
 
 Ingredients (1 serving):
 - 2 eggs
@@ -22,7 +22,7 @@ Steps:
 
 Crisp golden edges, a soft steamy middle, sweet pops of corn and cool tangy yogurt.
 
-Protein: ~27 g per serving (eggs 12 g, yogurt 10 g, oats 5 g).`;
+Protein: ~30 g per serving (eggs 12 g, yogurt 10 g, oats 5 g, bread 3 g).`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
